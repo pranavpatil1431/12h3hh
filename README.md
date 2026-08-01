@@ -97,7 +97,7 @@ Include relevant screenshots here.
 
 🤝 Contributors
 
-    Yashraj
+     pranav  and    Yashraj and team 
 
 📄 License
 
